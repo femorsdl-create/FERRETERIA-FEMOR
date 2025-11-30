@@ -1,0 +1,11 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+header { background: #333; color: white; padding: 1rem; text-align: center; }
+nav a { color: white; margin: 0 10px; text-decoration: none; }
+.productos { display: flex; flex-wrap: wrap; justify-content: center; padding: 2rem; }
+.producto { border: 1px solid #ccc; border-radius: 5px; margin: 10px; padding: 1rem; width: 200px; text-align: center; }
+.producto img { width: 100%; height: auto; }
+form { max-width: 400px; margin: 2rem auto; padding: 1rem; border: 1px solid #ccc; border-radius: 5px; }
+form input, form textarea { width: 100%; margin: 10px 0; padding: 10px; }
+button { background: #333; color: white; border: none; padding: 10px 20px; cursor: pointer; }
+button:hover { background: #555; }
+footer { background: #333; color: white; text-align: center; padding: 1rem; margin-top: 2rem; }
